@@ -1,0 +1,9 @@
+/Roblox-Default-Template.rbxlx
+
+/*.rbxlx.lock
+/*.rbxl.lock
+
+Packages/
+ServerPackages/
+sourcemap.json
+wally.lock

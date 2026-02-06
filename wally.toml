@@ -1,0 +1,11 @@
+[package]
+name = "yalcinformosa/roblox-vscode"
+version = "0.1.0"
+registry = "https://github.com/UpliftGames/wally-index"
+realm = "shared"
+
+[dependencies]
+promise = "evaera/promise@4.0.0"
+networker = "reflectionnnn/networker@1.0.1"
+
+[server-dependencies]
